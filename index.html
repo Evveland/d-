@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Carlos Sully Bonnelly Ginebra · Consultoría en Alianzas Público-Privadas</title>
+<meta name="claude:search" content="Sitio web profesional de un consultor en alianzas público-privadas que ofrece servicios a gobiernos. Incluye perfil, servicios, método de trabajo, formación, formulario de contacto y un repositorio de artículos de opinión con buscador y filtros por tema. Estilo editorial azul marino y dorado, similar a la web de una firma de consultoría.">
 <meta name="description" content="Consultoría para gobiernos en alianzas público-privadas (APP), inversión pública, transporte urbano y contratación pública. Dr. Ingeniero de Caminos, Canales y Puertos.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -270,9 +271,9 @@
       </div>
     </div>
     <form id="form">
-      <input name="nombre" placeholder="Nombre y cargo" required>
-      <input name="entidad" placeholder="Institución / gobierno" required>
-      <select name="servicio">
+      <input id="f-nombre" name="nombre" placeholder="Nombre y cargo" required>
+      <input id="f-entidad" name="entidad" placeholder="Institución / gobierno" required>
+      <select id="f-servicio" name="servicio">
         <option>Estructuración de APP</option>
         <option>Evaluación y valor por dinero</option>
         <option>Marco legal e institucional</option>
@@ -280,7 +281,7 @@
         <option>Supervisión de contratos</option>
         <option>Formación de equipos</option>
       </select>
-      <textarea name="mensaje" placeholder="Breve descripción del proyecto" required></textarea>
+      <textarea id="f-mensaje" name="mensaje" placeholder="Breve descripción del proyecto" required></textarea>
       <button class="btn gold" type="submit">Enviar solicitud</button>
     </form>
   </div>
@@ -329,6 +330,7 @@
       </article>`).join("");
   }
   render();
+  addEventListener("claude:export", e => e.detail.setRows("#list", ARTICULOS.map(a => ({Título:a.titulo, Medio:a.medio, Fecha:a.fecha, Tema:a.tema, Resumen:a.resumen, Enlace:a.url}))));
 
   $("form").addEventListener("submit", e => {
     e.preventDefault();
@@ -337,5 +339,6 @@
     location.href = `mailto:${CORREO}?subject=${encodeURIComponent("Consulta: " + d.get("servicio"))}&body=${encodeURIComponent(body)}`;
   });
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#form input,#form textarea,#form select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
