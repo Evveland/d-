@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate icon" href="assets/favicon.svg">
+<title>Biografía · Rafael F. Bonnelly Fondeur</title>
+<meta name="description" content="Biografía completa de Rafael Filiberto Bonnelly Fondeur — abogado, académico, diplomático, servidor público y estadista dominicano.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
+<style>
+  /* Retratos gallery — chronological portrait strip */
+  .retratos {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 22px;
+  }
+  .retrato { margin: 0; }
+  .retrato-frame {
+    aspect-ratio: 700 / 825;
+    background: var(--bone);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    display: block;
+    position: relative;
+  }
+  .retrato-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .retrato figcaption {
+    margin-top: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .retrato figcaption .yr {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--brass);
+    font-weight: 500;
+  }
+  .retrato figcaption .role {
+    font-family: var(--font-display);
+    font-size: 15px;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  @media (max-width: 1100px) {
+    .retratos { grid-template-columns: repeat(3, 1fr); gap: 26px 22px; }
+  }
+  @media (max-width: 640px) {
+    .retratos { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  /* In-article paired figure (2-up) */
+  .figure-pair {
+    margin: 36px 0;
+    padding: 28px;
+    background: var(--cream);
+    border: 1px solid var(--rule);
+    border-radius: var(--radius);
+  }
+  .figure-pair-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .figure-pair-grid .pair-cell {
+    aspect-ratio: 700 / 825;
+    background: var(--bone);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    overflow: hidden;
+  }
+  .figure-pair-grid .pair-cell img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .figure-pair > figcaption {
+    margin-top: 18px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    color: var(--gris);
+  }
+  @media (max-width: 640px) {
+    .figure-pair-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body data-screen-label="Biografía">
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>Fundación Presidente Rafael F. Bonnelly</span>
+    <span>Santo Domingo · República Dominicana</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <div class="seal">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="16" cy="16" r="13"></circle>
+          <text x="16" y="20" text-anchor="middle" font-family="Newsreader, serif" font-size="11" font-weight="500" fill="currentColor" stroke="none">RFB</text>
+        </svg>
+      </div>
+      <div class="brand-text"><strong>Fundación Presidente Rafael F. Bonnelly</strong><span>Bonnelly.org · Est. 2025</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="biografia.html" class="active">Biografía</a></li>
+      <li><a href="presidencia.html">Presidencia</a></li>
+      <li><a href="archivo.html">Archivo</a></li>
+      <li><a href="wiki/index.html">Wiki</a></li>
+      <li><a href="programas.html">Programas</a></li>
+      <li><a href="fundacion.html">Fundación</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="contacto.html">Contacto <span class="arrow">→</span></a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="breadcrumbs" aria-label="Migas de pan">
+  <div class="breadcrumbs-inner">
+      <a href="index.html">Inicio</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <span class="here" aria-current="page">Biografía</span>
+  </div>
+</nav>
+<main>
+
+<!-- Hero -->
+<section class="hero short">
+  <div class="container">
+    <div class="eyebrow">Biografía · 1904—1979</div>
+    <h1 class="serif" style="font-size:clamp(48px,7vw,108px);max-width:18ch">Rafael Filiberto Bonnelly Fondeur</h1>
+    <p class="lead" style="margin-top:24px">Abogado, académico, diplomático, servidor público y estadista. Una vida al servicio de la institucionalidad dominicana, en una época donde la institucionalidad era una rareza.</p>
+    <div class="hero-meta">
+      <span><span class="dot"></span> Santiago de los Caballeros</span>
+      <span><span class="dot"></span> Universidad de Santo Domingo · Licenciado en Derecho, 1926</span>
+      <span><span class="dot"></span> Academia Dominicana de la Lengua · Sillón O</span>
+    </div>
+  </div>
+</section>
+
+<!-- Retratos · cronología visual -->
+<section style="background:var(--cream);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Retratos · 1925 — 1979</div>
+        <h2 class="serif">Una vida en seis tiempos.</h2>
+      </div>
+      <div class="num-marker">§ Galería</div>
+    </div>
+
+    <div class="retratos">
+      <figure class="retrato">
+        <div class="retrato-frame">
+          <img src="assets/img/biografia/joven-1920s.png" alt="Rafael F. Bonnelly joven, finales de los años 1920">
+        </div>
+        <figcaption>
+          <span class="yr">c. 1928</span>
+          <span class="role">Joven abogado en Santiago</span>
+        </figcaption>
+      </figure>
+      <figure class="retrato">
+        <div class="retrato-frame">
+          <img src="assets/img/biografia/tribunal-justicia.png" alt="Tribunal con jueces y oficiales, finales de los años 1940">
+        </div>
+        <figcaption>
+          <span class="yr">1948 — 49</span>
+          <span class="role">Procurador General de la República</span>
+        </figcaption>
+      </figure>
+      <figure class="retrato">
+        <div class="retrato-frame">
+          <img src="assets/img/biografia/secretario-justicia-1956.png" alt="Lic. Rafael F. Bonnelly, Secretario de Estado de Justicia">
+        </div>
+        <figcaption>
+          <span class="yr">1956 — 57</span>
+          <span class="role">Secretario de Estado de Justicia</span>
+        </figcaption>
+      </figure>
+      <figure class="retrato">
+        <div class="retrato-frame">
+          <img src="assets/img/biografia/retrato-1950s.png" alt="Rafael F. Bonnelly, retrato de los años 1950">
+        </div>
+        <figcaption>
+          <span class="yr">c. 1960</span>
+          <span class="role">Vicepresidente de la República</span>
+        </figcaption>
+      </figure>
+      <figure class="retrato">
+        <div class="retrato-frame">
+          <img src="assets/img/biografia/retrato-1970s.png" alt="Rafael F. Bonnelly, retrato de los años 1970">
+        </div>
+        <figcaption>
+          <span class="yr">c. 1978</span>
+          <span class="role">Las cartas a Balaguer</span>
+        </figcaption>
+      </figure>
+      <figure class="retrato">
+        <div class="retrato-frame">
+          <img src="assets/img/biografia/retrato-color.png" alt="Retrato coloreado de Rafael F. Bonnelly en sus últimos años">
+        </div>
+        <figcaption>
+          <span class="yr">1979</span>
+          <span class="role">Últimos retratos · Santo Domingo</span>
+        </figcaption>
+      </figure>
+    </div>
+
+    <p style="margin-top:32px;max-width:760px;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)">
+      Seis fotografías · cinco décadas · una sola convicción institucional.
+    </p>
+  </div>
+</section>
+
+<!-- Article with side notes -->
+<section>
+  <div class="container">
+    <div class="article-with-side">
+      <article class="article">
+        <div class="article-meta">
+          <span><strong>Nacimiento</strong><br>22 ago 1904</span>
+          <span><strong>Defunción</strong><br>28 dic 1979</span>
+          <span><strong>Cónyuge</strong><br>Aída Mercedes Batlle Morell</span>
+          <span><strong>Hijos</strong><br>Luisa Amelia · Rafael Francisco · Juan Sully · Aída María</span>
+        </div>
+
+        <h2><span class="num">§ 01 — Orígenes y formación</span>Vida temprana en Santiago</h2>
+        <p class="dropcap">Rafael Filiberto Bonnelly Fondeur nació el 22 de agosto de 1904 en Santiago de los Caballeros, segunda ciudad de la República Dominicana. Provenía de una familia de raíces corsas y francesas; su abuelo paterno, Furcy Fondeur, fue militar de origen francés y héroe de la Guerra de Restauración. Sus padres —Carlos Sully Bonnelly Arnaud y María Luisa Fondeur Fernández— formaban parte de la sociedad ilustrada del Cibao a comienzos del siglo XX.</p>
+        <p>Cursó sus primeros estudios en Santiago y luego se trasladó a Santo Domingo. Allí ingresó a la Universidad de Santo Domingo —la más antigua de América— y obtuvo la licenciatura en Derecho el 27 de marzo de 1926. Poco después comenzó a enseñar en la Escuela Normal de Santo Domingo, donde permanecería entre 1926 y 1930.</p>
+        <p>En diciembre de 1930 contrajo matrimonio con <em class="display-italic">Aída Mercedes Batlle Morell</em>, quien había sido alumna suya. La pareja tuvo cuatro hijos: Luisa Amelia, Rafael Francisco, Juan Sully y Aída María.</p>
+
+        <figure>
+          <div style="aspect-ratio:5/3;background:var(--bone);border-radius:4px;overflow:hidden">
+            <img data-drive="1Wgn2cjstty7j8CEf3GpT5DbHG-D3veEP" data-w="1400" alt="Familia Bonnelly en los años 1930" style="width:100%;height:100%;object-fit:cover;filter:sepia(.2) contrast(1.05)">
+          </div>
+          <figcaption>«Bonnelada» · Fotografía familiar de los años 1930. Archivo Bonnelly.</figcaption>
+        </figure>
+
+        <h2 id="derecho"><span class="num">§ 02 — Vida pública</span>Abogado, profesor y constitucionalista</h2>
+        <p>Bonnelly fue profesor de derecho constitucional y derecho civil en la Universidad de Santo Domingo, y posteriormente su rector entre 1949 y 1953. Su trayectoria pública abarcó cinco décadas y casi todos los rincones del Estado dominicano:</p>
+
+        <ul>
+          <li><strong style="color:var(--ink)">Diputado al Congreso Nacional</strong> · 1930. Votó en contra del proyecto de ley educativa enviado por Trujillo, gesto que le valió una proscripción de doce años.</li>
+          <li><strong style="color:var(--ink)">Senador</strong> · 1942—1944, tras la amnistía general.</li>
+          <li><strong style="color:var(--ink)">Secretario de Interior</strong> · 1944—1946.</li>
+          <li><strong style="color:var(--ink)">Secretario de Trabajo</strong> · 1946—1948.</li>
+          <li><strong style="color:var(--ink)">Procurador General de la República</strong> · 1948—1949.</li>
+          <li><strong style="color:var(--ink)">Rector de la Universidad de Santo Domingo</strong> · 1949—1953.</li>
+          <li><strong style="color:var(--ink)">Secretario de la Presidencia</strong> · 1953—1954.</li>
+          <li><strong style="color:var(--ink)">Secretario de Educación, Bellas Artes y Culto</strong> · 1954.</li>
+          <li><strong style="color:var(--ink)">Embajador en España</strong> · 1954—1956.</li>
+          <li><strong style="color:var(--ink)">Secretario de Justicia</strong> · 1956—1957.</li>
+          <li><strong style="color:var(--ink)">Embajador en Venezuela</strong> · 1957—1959.</li>
+          <li><strong style="color:var(--ink)">Vicepresidente de la República</strong> · 1960—1962.</li>
+          <li><strong style="color:var(--ink)">Presidente del Consejo de Estado</strong> · 18 ene 1962 — 27 feb 1963.</li>
+        </ul>
+
+        <p>Publicó en 1948 el tratado <em class="display-italic">Derecho Constitucional</em>, reeditado décadas más tarde por el Tribunal Constitucional en su colección de Clásicos del Derecho Constitucional. En él Bonnelly definía el Poder Electoral como «el medio por el cual la nación ejerce la soberanía» y afirmaba que ejercer el sufragio era un deber cívico, no solamente un derecho.</p>
+
+        <figure>
+          <div style="aspect-ratio:5/3;background:var(--bone);border-radius:4px;overflow:hidden">
+            <img data-drive="1tFO2ZjW66SVKHYvs8nmdZfwtkESZXC9b" data-w="1400" alt="Bonnelly presentando credenciales al General Franco en España, 1954" style="width:100%;height:100%;object-fit:cover;filter:sepia(.18) contrast(1.06)">
+          </div>
+          <figcaption>Presentación de credenciales al General Franco en Madrid · 1954. Archivo Bonnelly.</figcaption>
+        </figure>
+
+        <h2><span class="num">§ 03 — Estadista</span>El Consejo de Estado, 1962</h2>
+        <p>Tras el ajusticiamiento de Trujillo en mayo de 1961, Bonnelly —entonces Vicepresidente— fue una de las figuras más experimentadas disponibles para conducir la transición. El 16 de enero de 1962, un golpe militar de derecha derrocó el primer Consejo de Estado. Bonnelly se presentó personalmente al Parque Independencia: <em>«un abogado de aspecto apacible»</em>, lo describió la revista Time, que enfrentó a las tropas desde un balcón pidiendo cordura y estuvo a punto de ser baleado por los artilleros de los tanques.</p>
+
+        <blockquote>«Soy el presidente de la República y del Consejo de Estado.»<br><small style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--gris);text-transform:uppercase;display:block;margin-top:14px">— Declaración inaugural, 18 de enero de 1962</small></blockquote>
+
+        <p>Su gestión —apenas trece meses— restauró las libertades civiles, confiscó los bienes de la familia Trujillo, promulgó la Ley No. 5880 contra la propaganda trujillista, reformó la Constitución para imponer voto obligatorio y permitir candidaturas de exiliados —abriendo paso a Juan Bosch—, y organizó las elecciones generales del 20 de diciembre de 1962. El 27 de febrero de 1963 entregó pacíficamente la presidencia a Bosch.</p>
+        <p><a class="btn btn-ghost" href="presidencia.html">Cronología detallada de la transición <span class="arrow">→</span></a></p>
+
+        <h2 id="cartas-1978"><span class="num">§ 04 — Guardián de la democracia</span>Las cartas de 1978</h2>
+        <p>En las elecciones de mayo de 1978, cuando el entonces presidente Joaquín Balaguer pareció dispuesto a desconocer el triunfo de Antonio Guzmán, Bonnelly volvió al primer plano público con su pluma. Mantuvo durante dos semanas un debate epistolar con Balaguer en los principales periódicos del país. Sus cartas —firmes, eruditas, irrebatibles— recordaban los principios de la democracia y el deber de respetar el voto popular.</p>
+
+        <figure>
+          <div style="aspect-ratio:4/3;background:var(--bone);border-radius:4px;overflow:hidden">
+            <img data-drive="1R1KGvSCZj0Ir58NuWyKVOM1LxdcSUPNM" data-w="1400" alt="Recorte de prensa: «Balaguer contesta carta de Bonnelly», 1978" style="width:100%;height:100%;object-fit:cover;filter:sepia(.22) contrast(1.06)">
+          </div>
+          <figcaption>«Balaguer contesta carta de Bonnelly» · Recorte de prensa, 1978. Archivo Bonnelly.</figcaption>
+        </figure>
+
+        <p>El intercambio fue decisivo para que Balaguer finalmente reconociera el triunfo de Guzmán. Comenzó así la primera sucesión democrática ininterrumpida en la historia dominicana —una tradición que continúa hasta hoy.</p>
+
+        <h2><span class="num">§ 05 — Legado</span>El bridge-builder</h2>
+        <p>El historiador Miguel Guerrero resumió la trayectoria en una frase: <em class="display-italic">«Bonnelly entregó el mando sin sangre y con honor.»</em> Académicos, juristas y políticos —incluso sus adversarios— coinciden en describirlo como un puente: la estructura silenciosa sobre la que otros caminaron hacia el poder.</p>
+
+        <figure>
+          <div style="aspect-ratio:3/2;background:var(--bone);border-radius:4px;overflow:hidden">
+            <img src="assets/img/family-bonnelly-1970.png" alt="Retrato familiar de Rafael F. Bonnelly Fondeur con su esposa, hijas y nietos, circa 1970" style="width:100%;height:100%;object-fit:cover;filter:sepia(.18) contrast(1.04)">
+          </div>
+          <figcaption>Retrato familiar · circa 1970. Rafael F. Bonnelly Fondeur y Aída Mercedes Batlle Morell, al centro, rodeados de tres generaciones. De izquierda a derecha: los Bonnelly Ricart, los Hernández Bonnelly y los Bisonó Bonnelly. Archivo Bonnelly.</figcaption>
+        </figure>
+
+        <p>Rafael Filiberto Bonnelly Fondeur falleció el 28 de diciembre de 1979 en Santo Domingo. Su obra constitucional, las leyes bancarias y de vivienda promulgadas bajo su gobierno, y la Constitución reformada de 1962 permanecen vigentes en la arquitectura institucional de la República Dominicana.</p>
+
+        <div style="margin-top:48px;padding:24px;background:var(--cream);border-left:3px solid var(--brass);border-radius:4px">
+          <div class="eyebrow" style="margin-bottom:8px">Lectura recomendada</div>
+          <p style="margin:0"><strong style="color:var(--ink)">Derecho Constitucional</strong> · Rafael F. Bonnelly. Madrid, 1948. Reeditado por el Tribunal Constitucional de la República Dominicana en su serie «Clásicos del Derecho Constitucional Dominicano».</p>
+        </div>
+      </article>
+
+      <aside class="side-notes">
+        <div class="note">
+          <strong>Familia</strong>
+          Hijo de Carlos Sully Bonnelly Arnaud y María Luisa Fondeur Fernández. Nieto del general Furcy Fondeur, héroe de la Guerra de Restauración.
+        </div>
+        <div class="note">
+          <strong>Formación</strong>
+          Licenciatura en Derecho, Universidad de Santo Domingo. 27 de marzo de 1926.
+        </div>
+        <div class="note">
+          <strong>Academia</strong>
+          Miembro numerario de la Academia Dominicana de la Lengua, ocupando el Sillón O.
+        </div>
+        <div class="note">
+          <strong>Sucesión</strong>
+          Entrega pacífica del poder el 27 de febrero de 1963 a Juan Bosch, presidente electo democráticamente.
+        </div>
+        <div class="note">
+          <strong>Defunción</strong>
+          28 de diciembre de 1979, Santo Domingo, República Dominicana.
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- Next steps CTA -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="cta-banner">
+      <div class="ribbon">Continuar la lectura</div>
+      <div>
+        <div class="eyebrow" style="color:var(--brass-2)">Capítulo siguiente</div>
+        <h2 class="serif">La Transición Democrática.</h2>
+        <p>El gobierno provisional, la reforma constitucional y las primeras elecciones libres en treinta y un años. Una cronología detallada del periodo 1961—1963.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-brass" href="presidencia.html">Leer transición <span class="arrow">→</span></a>
+        <a class="btn btn-outline on-dark" href="archivo.html">Ver archivo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="brand-block">
+      <div class="seal" style="background:var(--navy-2);color:var(--brass-soft);border:1px solid var(--brass);border-radius:50%;display:grid;place-items:center">
+        <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="16" cy="16" r="13"></circle>
+          <text x="16" y="20" text-anchor="middle" font-family="Newsreader, serif" font-size="11" font-weight="500" fill="currentColor" stroke="none">RFB</text>
+        </svg>
+      </div>
+      <strong>Fundación Presidente Rafael F. Bonnelly</strong>
+      <p>Preservar el pasado para fortalecer el futuro democrático.</p>
+    </div>
+    <div>
+      <h4>Navegar</h4>
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/biografia.html">Biografía</a></li>
+        <li><a href="/presidencia.html">La Presidencia</a></li>
+        <li><a href="/archivo.html">Archivo Bonnelly</a></li>
+        <li><a href="/wiki/">Wiki</a></li>
+        <li><a href="/programas.html">Programas</a></li>
+        <li><a href="/fundacion.html">La Fundación</a></li>
+        <li><a href="/contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="mailto:contacto@bonnelly.org">contacto@bonnelly.org</a></li>
+        <li>Santo Domingo</li>
+        <li>República Dominicana</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Recursos</h4>
+      <ul>
+        <li><a href="presidencia.html#cronologia">Cronología 1962–63</a></li>
+        <li><a href="biografia.html#derecho">Derecho Constitucional</a></li>
+        <li><a href="fundacion.html#valores">Misión y valores</a></li>
+        <li><a href="contacto.html#aportar">Aportar materiales</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 Fundación Presidente Rafael F. Bonnelly · Asociación sin fines de lucro · Ley 122-05</span>
+    <span>«Sin Bonnelly, Bosch no llega.»</span>
+  </div>
+</footer>
+
+</body>
+</html>

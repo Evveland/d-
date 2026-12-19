@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="alternate icon" href="assets/favicon.svg">
+<title>La Presidencia · 1962—1963 · Bonnelly.org</title>
+<meta name="description" content="El Consejo de Estado, la cronología de la transición democrática y las leyes promulgadas durante la presidencia de Rafael F. Bonnelly Fondeur (1962—1963).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,300;1,6..72,400&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<script src="assets/site.js" defer></script>
+<style>
+  .ley-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  @media (max-width: 980px) { .ley-grid { grid-template-columns: 1fr 1fr; gap: 18px; } }
+  @media (max-width: 640px) { .ley-grid { grid-template-columns: 1fr; } }
+  .ley-card {
+    aspect-ratio: 700 / 825;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: #16315a;
+    box-shadow: var(--shadow-sm);
+    transition: transform .2s ease, box-shadow .2s ease;
+    border: 1px solid var(--rule);
+    display: block;
+  }
+  .ley-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+  .ley-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .ley-cover {
+    aspect-ratio: 700 / 825;
+    overflow: hidden;
+    border-radius: var(--radius);
+    background: #16315a;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--rule);
+    max-width: 380px;
+  }
+  .ley-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* Chapter divider — between Transición and Leyes sections */
+  .chapter-divider {
+    text-align: center;
+    padding: clamp(48px, 6vw, 80px) 0 0;
+  }
+  .chapter-divider .ornament {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: .24em;
+    text-transform: uppercase;
+    color: var(--brass);
+  }
+  .chapter-divider .ornament::before,
+  .chapter-divider .ornament::after {
+    content: "";
+    width: 48px;
+    height: 1px;
+    background: var(--brass);
+  }
+  .chapter-divider h2 {
+    margin-top: 18px;
+    font-size: clamp(40px, 5vw, 64px);
+  }
+</style>
+</head>
+<body data-screen-label="Presidencia">
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span>Fundación Presidente Rafael F. Bonnelly</span>
+    <span>La Presidencia · 18 ene 1962 — 27 feb 1963</span>
+  </div>
+</div>
+
+<header class="header">
+  <div class="nav">
+    <a class="brand" href="index.html">
+      <div class="seal">
+        <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="16" cy="16" r="13"></circle>
+          <text x="16" y="20" text-anchor="middle" font-family="Newsreader, serif" font-size="11" font-weight="500" fill="currentColor" stroke="none">RFB</text>
+        </svg>
+      </div>
+      <div class="brand-text"><strong>Fundación Presidente Rafael F. Bonnelly</strong><span>Bonnelly.org · Est. 2025</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="biografia.html">Biografía</a></li>
+      <li><a href="presidencia.html" class="active">Presidencia</a></li>
+      <li><a href="archivo.html">Archivo</a></li>
+      <li><a href="wiki/index.html">Wiki</a></li>
+      <li><a href="programas.html">Programas</a></li>
+      <li><a href="fundacion.html">Fundación</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="contacto.html">Contacto <span class="arrow">→</span></a>
+    </div>
+  </div>
+</header>
+
+
+<nav class="breadcrumbs" aria-label="Migas de pan">
+  <div class="breadcrumbs-inner">
+      <a href="index.html">Inicio</a>
+      <span class="sep" aria-hidden="true">›</span>
+      <span class="here" aria-current="page">Presidencia</span>
+  </div>
+</nav>
+<main>
+
+<!-- HERO -->
+<section class="hero short">
+  <div class="container">
+    <div class="eyebrow">La Presidencia · 1962 — 1963</div>
+    <h1 class="serif" style="max-width:22ch">El Consejo de Estado y las primeras elecciones libres en treinta y un años.</h1>
+    <p class="lead" style="margin-top:24px">Trece meses al frente del gobierno provisional dominicano. Un cuerpo legislativo que reescribió el Estado, una constitución reformada, y la transferencia pacífica del poder a un opositor electo democráticamente.</p>
+    <div class="hero-meta">
+      <span><span class="dot"></span> 18 ene 1962 — Instalación</span>
+      <span><span class="dot"></span> 20 dic 1962 — Elecciones libres</span>
+      <span><span class="dot"></span> 27 feb 1963 — Entrega del poder</span>
+    </div>
+    <div class="hero-actions">
+      <a class="btn btn-brass" href="#cronologia">Ver cronología <span class="arrow">↓</span></a>
+      <a class="btn btn-outline on-dark" href="#leyes">Leyes promulgadas <span class="arrow">↓</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- INTRO -->
+<section>
+  <div class="container">
+    <div class="grid-2 lead-right">
+      <div>
+        <div class="eyebrow">Una nación frente a una decisión histórica</div>
+        <h2 class="serif" style="margin-top:14px">El vacío después de Trujillo.</h2>
+        <p class="lead" style="margin-top:18px">Tras el ajusticiamiento de Rafael Leónidas Trujillo el 30 de mayo de 1961, la República Dominicana enfrentó la transición más delicada de su historia republicana: desmontar los restos de una dictadura de treinta y un años y construir, casi desde cero, las condiciones para una elección libre.</p>
+        <p style="margin-top:14px">El 1 de enero de 1962, el presidente Joaquín Balaguer instaló un Consejo de Estado de siete miembros como junta interina. Bonnelly fue su Primer Vicepresidente durante las dos primeras semanas. El 16 de enero, un golpe militar de derecha derrocó el Consejo. Dos días después, presionado por la diplomacia estadounidense y la protesta popular, Rodríguez Echavarría capituló y huyó del país.</p>
+      </div>
+      <figure style="margin:0">
+        <div style="aspect-ratio:5/4;background:var(--bone);border:1px solid var(--rule);border-radius:6px;overflow:hidden;box-shadow:var(--shadow)">
+          <img data-drive="13rlbYfau3FILXye2t1g5IR56w5ebDE2R" data-w="1400" alt="Consejo de Estado, 1962" style="width:100%;height:100%;object-fit:cover;filter:sepia(.14) contrast(1.05)">
+        </div>
+        <figcaption style="margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)">Sesión del Consejo de Estado · 1962</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section-dark" id="cronologia">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Cronología</div>
+        <h2 class="serif">Trece meses que definieron una república.</h2>
+      </div>
+      <div class="num-marker" style="color:var(--brass-2)">§ Línea de tiempo</div>
+    </div>
+
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="when">30 mayo<small>1961</small></div>
+        <div class="dot"><span class="marker"></span></div>
+        <div>
+          <h3>Ajusticiamiento de Trujillo</h3>
+          <p>Rafael Leónidas Trujillo Molina es ajusticiado en la carretera Sánchez. Bonnelly se mantiene como Vicepresidente bajo el efímero gobierno de Balaguer.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="when">1 enero<small>1962</small></div>
+        <div class="dot"><span class="marker"></span></div>
+        <div>
+          <h3>Primer Consejo de Estado</h3>
+          <p>Balaguer instala un Consejo de Estado de siete miembros como junta interina. Bonnelly es Primer Vicepresidente. El país recibe el reconocimiento diplomático de los Estados Unidos el 7 de enero.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="when">16 enero<small>1962</small></div>
+        <div class="dot"><span class="marker major"></span></div>
+        <div>
+          <h3>Golpe militar de derecha</h3>
+          <p>El general Pedro Rodríguez Echavarría derroca el Consejo. Balaguer se asila. Tanques y tropas rodean el Parque Independencia. Bonnelly llega al lugar para apelar a la cordura, encarando personalmente a los artilleros.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="when">18 enero<small>1962</small></div>
+        <div class="dot"><span class="marker major"></span></div>
+        <div>
+          <h3>Instalación del Consejo reorganizado</h3>
+          <p>Contragolpe pro-democracia, respaldado por la presión diplomática estadounidense. Bonnelly es instalado como Presidente del Consejo de Estado: <em>«Soy el presidente de la República y del Consejo de Estado.»</em></p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="when">3 mayo<small>1962</small></div>
+        <div class="dot"><span class="marker"></span></div>
+        <div>
+          <h3>Ley No. 5880</h3>
+          <p>Promulgación de la ley contra cualquier forma de propaganda o actividad política trujillista. La medida criminaliza la apología de la dictadura y desmantela el aparato simbólico del régimen.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="when">16 septiembre<small>1962</small></div>
+        <div class="dot"><span class="marker major"></span></div>
+        <div>
+          <h3>Reforma constitucional</h3>
+          <p>El Consejo de Estado, en función de asamblea constituyente, aprueba la reforma de la Constitución. Voto obligatorio. Eliminación de la cláusula que exigía residencia continua en el país durante los cinco años previos —abriendo la candidatura a exiliados como Juan Bosch.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="when">20 diciembre<small>1962</small></div>
+        <div class="dot"><span class="marker major"></span></div>
+        <div>
+          <h3>Elecciones generales</h3>
+          <p>Primeras elecciones libres en treinta y un años. Supervisión internacional de la OEA con cuarenta y seis observadores. Juan Bosch (PRD) obtiene aproximadamente el 60 % de los votos. Sin fraude, sin coerción.</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="when">27 febrero<small>1963</small></div>
+        <div class="dot"><span class="marker major"></span></div>
+        <div>
+          <h3>Entrega del poder</h3>
+          <p>Día de la Independencia. Bonnelly entrega pacíficamente la presidencia a Juan Bosch en ceremonia formal en el Congreso. Una de las pocas transferencias democráticas voluntarias en la historia dominicana moderna.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- KEY MEASURES -->
+<section>
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Medidas clave del gobierno provisional</div>
+        <h2 class="serif">Lo que se logró en trece meses.</h2>
+      </div>
+      <div class="num-marker">§ Legislación</div>
+    </div>
+
+    <div class="grid-3">
+      <article class="card">
+        <div class="num">I</div>
+        <h3>Libertades civiles</h3>
+        <p>Apertura del espacio político. Los partidos de oposición —el PRD de Bosch, la UCN de Viriato Fiallo— pueden operar abiertamente por primera vez en décadas. La prensa recupera su libertad.</p>
+      </article>
+      <article class="card">
+        <div class="num">II</div>
+        <h3>Confiscación trujillista</h3>
+        <p>Confiscación de los bienes de la familia Trujillo y sus allegados, declarándolos propiedad del Estado. Las plantaciones azucareras y empresas industriales pasan al control público.</p>
+      </article>
+      <article class="card">
+        <div class="num">III</div>
+        <h3>Ley No. 5880</h3>
+        <p>Prohibición de toda actividad o propaganda trujillista. La «evocación o exaltación de aquella tiranía vergonzosa e indescriptible» se reconoce como acto subversivo al orden democrático.</p>
+      </article>
+      <article class="card">
+        <div class="num">IV</div>
+        <h3>Reforma constitucional</h3>
+        <p>Voto obligatorio. Eliminación de la cláusula de residencia continua. Restauración del equilibrio de poderes. La «Constitución de Bonnelly» abrió una nueva ventana de democracia.</p>
+      </article>
+      <article class="card">
+        <div class="num">V</div>
+        <h3>Ley de Bancos</h3>
+        <p>Modernización del marco regulatorio bancario y financiero. Una pieza fundamental del Estado dominicano que permaneció en vigor durante décadas posteriores.</p>
+      </article>
+      <article class="card">
+        <div class="num">VI</div>
+        <h3>Ley de Vivienda</h3>
+        <p>Primer marco legal para programas de vivienda pública y regulación inmobiliaria. Base de las políticas habitacionales de las décadas siguientes.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE / DERECHO CONSTITUCIONAL -->
+<section style="background:var(--cream);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+  <div class="container">
+    <div class="grid-2" style="align-items:center">
+      <figure style="margin:0">
+        <div style="aspect-ratio:4/3;background:var(--bone);border:1px solid var(--rule);border-radius:6px;overflow:hidden">
+          <img data-drive="1uvHk5E1KES0tgdQ0OBil3Eh3IKAo9WSX" data-w="1400" alt="Derecho Constitucional — tratado de Rafael F. Bonnelly, Madrid 1948" style="width:100%;height:100%;object-fit:contain;background:var(--paper);filter:sepia(.12) contrast(1.05)">
+        </div>
+        <figcaption style="margin-top:14px;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)">«Derecho Constitucional» · tratado de Rafael F. Bonnelly · Madrid, 1948</figcaption>
+      </figure>
+      <div>
+        <div class="eyebrow">Constitución de Bonnelly</div>
+        <h2 class="serif" style="margin-top:14px">«Es el deber de todo ciudadano ejercer el derecho al sufragio.»</h2>
+        <p style="margin-top:20px;font-size:18px;color:var(--ink-soft)">La reforma constitucional de septiembre de 1962 estableció el voto obligatorio. Era una idea que Bonnelly defendía desde su <em class="display-italic">Derecho Constitucional</em> de 1948: el sufragio como deber cívico, no solamente como derecho. <em class="display-italic">«El voto es la expresión más clara de la voluntad del pueblo.»</em></p>
+        <p style="margin-top:14px;font-size:16px;color:var(--gris)">— Discurso ante la asamblea constituyente, 16 de septiembre de 1962.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CHAPTER DIVIDER — second movement: the laws -->
+<div class="container chapter-divider" id="leyes">
+  <div class="ornament">Segunda parte</div>
+  <h2 class="serif">El cuerpo legal de la transición.</h2>
+  <p class="lead" style="margin:18px auto 0;max-width:60ch;text-align:center">Doce leyes orgánicas y una nueva Constitución. En trece meses, el Consejo de Estado reescribió la institucionalidad del Estado dominicano.</p>
+</div>
+
+<!-- LEYES — Featured cover + intro -->
+<section>
+  <div class="container">
+    <div class="grid-2" style="align-items:center">
+      <div>
+        <div class="eyebrow">Compendio</div>
+        <h2 class="serif" style="margin-top:14px">Principales leyes promulgadas.</h2>
+        <p class="lead" style="margin-top:18px">El Consejo de Estado funcionó simultáneamente como ejecutivo y legislativo. Cada ley fue redactada con un objetivo doble: resolver un problema concreto del país posdictadura, y construir los cimientos jurídicos de una democracia que aún no existía formalmente.</p>
+        <p style="margin-top:14px">La Constitución de 1962, la Ley Electoral No. 5884 y la Ley Orgánica del Banco Central están entre las piezas más significativas. Otras —como la Ley de Reforma Agraria que creó el IAD, o la 5994 que dio origen al INAPA— construyeron infraestructura institucional que sigue operando seis décadas después.</p>
+      </div>
+      <div class="ley-cover" style="margin-left:auto">
+        <img src="assets/img/leyes/13.png" alt="Principales leyes promulgadas por Bonnelly — portada del compendio">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LAW GRID -->
+<section style="background:var(--cream);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <div class="eyebrow">Doce leyes orgánicas + Constitución 1962</div>
+        <h2 class="serif">Marco jurídico del Consejo de Estado.</h2>
+      </div>
+      <div class="num-marker">§ 1962</div>
+    </div>
+
+    <div class="ley-grid">
+      <a class="ley-card" href="assets/img/leyes/01.png" target="_blank" rel="noopener" aria-label="Ley No. 5852 — Dominio de Aguas Terrestres"><img src="assets/img/leyes/01.png" alt="Ley No. 5852 — Ley sobre Dominio de Aguas Terrestres y Distribución de Aguas Públicas (29 mar 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/02.png" target="_blank" rel="noopener" aria-label="Ley No. 5856 — Dirección General Forestal"><img src="assets/img/leyes/02.png" alt="Ley No. 5856 — Dirección General Forestal y INAPA (2 abr 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/03.png" target="_blank" rel="noopener" aria-label="Ley No. 5879 — Reforma Agraria"><img src="assets/img/leyes/03.png" alt="Ley No. 5879 — Reforma Agraria, creó el IAD (27 abr 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/04.png" target="_blank" rel="noopener" aria-label="Ley No. 5884 — Nueva Ley Electoral"><img src="assets/img/leyes/04.png" alt="Ley No. 5884 — Nueva Ley Electoral, marco para las elecciones generales de 1962 (3 may 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/05.png" target="_blank" rel="noopener" aria-label="Ley No. 5894 — Banco Nacional de la Vivienda"><img src="assets/img/leyes/05.png" alt="Ley No. 5894 — Ley Orgánica del Banco Nacional de la Vivienda (20 jun 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/06.png" target="_blank" rel="noopener" aria-label="Ley No. 5911 — Impuesto sobre la Renta"><img src="assets/img/leyes/06.png" alt="Ley No. 5911 — Ley de Impuesto sobre la Renta (22 may 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/07.png" target="_blank" rel="noopener" aria-label="Ley No. 5914 — Ley de Pesca"><img src="assets/img/leyes/07.png" alt="Ley No. 5914 — Ley de Pesca, regula la cría de peces y la pesca (22 may 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/08.png" target="_blank" rel="noopener" aria-label="Ley 5994 — INAPA"><img src="assets/img/leyes/08.png" alt="Ley 5994 — Creación del Instituto Nacional de Aguas Potables (12 dic 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/09.png" target="_blank" rel="noopener" aria-label="Constitución de 1962"><img src="assets/img/leyes/09.png" alt="Constitución de 1962 — Nueva Constitución de la República (16 sep 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/10.png" target="_blank" rel="noopener" aria-label="Ley No. 6132 — Expresión y Difusión del Pensamiento"><img src="assets/img/leyes/10.png" alt="Ley No. 6132 — Ley de Expresión y Difusión del Pensamiento (15 dic 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/11.png" target="_blank" rel="noopener" aria-label="Ley No. 6038 — Día de Acción de Gracias"><img src="assets/img/leyes/11.png" alt="Ley No. 6038 — Día Nacional de Acción de Gracias y Oraciones (18 sep 1962)"></a>
+      <a class="ley-card" href="assets/img/leyes/12.png" target="_blank" rel="noopener" aria-label="Ley No. 6142 — Banco Central"><img src="assets/img/leyes/12.png" alt="Ley No. 6142 — Ley Orgánica del Banco Central de la República Dominicana (19 dic 1962)"></a>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING REFLECTION -->
+<section>
+  <div class="container">
+    <div class="article" style="max-width:780px">
+      <div class="eyebrow">Lectura histórica</div>
+      <h2 class="serif" style="margin-top:14px">El bridge-builder.</h2>
+      <p class="dropcap">Aunque el gobierno electo de Bosch fue derrocado por un nuevo golpe militar siete meses después de tomar posesión, el experimento democrático de 1962—1963 sembró las raíces de la democracia dominicana actual. <em class="display-italic">«Sin Bonnelly, Bosch no llega»</em>, sintetizó un editorial en el cincuentenario de las elecciones.</p>
+      <p>Bonnelly demostró que un gobierno transitorio podía mantenerse neutral y permitir que la voluntad popular prevaleciera. Era —en palabras del jurista Milton Ray Guevara— el hombre que «restauró la democracia en tiempo récord» y abrió una segunda ventana para que el país caminara hacia la institucionalidad.</p>
+      <blockquote>«Bonnelly entregó el mando sin sangre y con honor.»<br><small style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--gris);text-transform:uppercase;display:block;margin-top:14px">— Miguel Guerrero, historiador y periodista</small></blockquote>
+      <p>La reforma constitucional, la Ley 5880, las leyes bancaria y de vivienda, y el precedente moral de una entrega pacífica del poder permanecen en la arquitectura institucional de la República Dominicana. El INAPA, el Banco Central, el Banco Nacional de la Vivienda, el Instituto Agrario Dominicano —todos nacieron en este período breve y siguen siendo piedras angulares del Estado dominicano. La memoria democrática no es un monumento al pasado: es un manual de uso para el presente.</p>
+      <blockquote>«Removió los pilares materiales y simbólicos de la tiranía.»<br><small style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--gris);text-transform:uppercase;display:block;margin-top:14px">— Juan Daniel Balcácer, historiador, sobre el legado legislativo del Consejo de Estado</small></blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="cta-banner">
+      <div class="ribbon">Material relacionado</div>
+      <div>
+        <div class="eyebrow" style="color:var(--brass-2)">Archivo histórico</div>
+        <h2 class="serif">Materiales primarios del período.</h2>
+        <p>Decretos, leyes, fotografías oficiales, recortes de prensa y documentos del Consejo de Estado. Repositorio abierto a investigadores, periodistas y ciudadanos.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-brass" href="archivo.html">Explorar archivo <span class="arrow">→</span></a>
+        <a class="btn btn-outline on-dark" href="contacto.html">Aportar materiales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="brand-block">
+      <div class="seal" style="background:var(--navy-2);color:var(--brass-soft);border:1px solid var(--brass);border-radius:50%;display:grid;place-items:center">
+        <svg width="34" height="34" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.4">
+          <circle cx="16" cy="16" r="13"></circle>
+          <text x="16" y="20" text-anchor="middle" font-family="Newsreader, serif" font-size="11" font-weight="500" fill="currentColor" stroke="none">RFB</text>
+        </svg>
+      </div>
+      <strong>Fundación Presidente Rafael F. Bonnelly</strong>
+      <p>Preservar el pasado para fortalecer el futuro democrático.</p>
+    </div>
+    <div>
+      <h4>Navegar</h4>
+      <ul>
+        <li><a href="/">Inicio</a></li>
+        <li><a href="/biografia.html">Biografía</a></li>
+        <li><a href="/presidencia.html">La Presidencia</a></li>
+        <li><a href="/archivo.html">Archivo Bonnelly</a></li>
+        <li><a href="/wiki/">Wiki</a></li>
+        <li><a href="/programas.html">Programas</a></li>
+        <li><a href="/fundacion.html">La Fundación</a></li>
+        <li><a href="/contacto.html">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="mailto:contacto@bonnelly.org">contacto@bonnelly.org</a></li>
+        <li>Santo Domingo</li>
+        <li>República Dominicana</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Recursos</h4>
+      <ul>
+        <li><a href="presidencia.html#cronologia">Cronología 1962–63</a></li>
+        <li><a href="presidencia.html#leyes">Leyes promulgadas</a></li>
+        <li><a href="biografia.html#derecho">Derecho Constitucional</a></li>
+        <li><a href="contacto.html#aportar">Aportar materiales</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="copy">
+    <span>© 2026 Fundación Presidente Rafael F. Bonnelly · Asociación sin fines de lucro · Ley 122-05</span>
+    <span>«Sin Bonnelly, Bosch no llega.»</span>
+  </div>
+</footer>
+
+</body>
+</html>
