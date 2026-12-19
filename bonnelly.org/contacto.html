@@ -142,15 +142,15 @@
         </div>
       </div>
 
-      <form class="form" onsubmit="event.preventDefault(); this.querySelector('[data-status]').style.display='block';">
+      <form class="form" id="contact-form" novalidate>
         <label>
           Tipo de consulta
-          <select required>
+          <select name="tipo" required>
             <option value="">Selecciona una categoría…</option>
-            <option>Aportar al archivo</option>
-            <option>Propuesta de alianza institucional</option>
-            <option>Postulación a programa o beca</option>
-            <option>Solicitud de prensa</option>
+            <option data-to="archivo@bonnelly.org">Aportar al archivo</option>
+            <option data-to="alianzas@bonnelly.org">Propuesta de alianza institucional</option>
+            <option data-to="programas@bonnelly.org">Postulación a programa o beca</option>
+            <option data-to="prensa@bonnelly.org">Solicitud de prensa</option>
             <option>Membresía / colaboración</option>
             <option>Otro</option>
           </select>
@@ -158,28 +158,26 @@
         <div class="form-row" style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
           <label>
             Nombre y apellidos
-            <input type="text" required placeholder="Tu nombre completo">
+            <input type="text" name="nombre" required autocomplete="name" placeholder="Tu nombre completo">
           </label>
           <label>
             Correo electrónico
-            <input type="email" required placeholder="tu@correo.com">
+            <input type="email" name="correo" required autocomplete="email" placeholder="tu@correo.com">
           </label>
         </div>
         <label>
           Institución <span style="text-transform:none;letter-spacing:0;color:var(--gris)">(opcional)</span>
-          <input type="text" placeholder="Universidad, medio, fundación o empresa">
+          <input type="text" name="institucion" autocomplete="organization" placeholder="Universidad, medio, fundación o empresa">
         </label>
         <label>
           Mensaje
-          <textarea required placeholder="Cuéntanos brevemente sobre tu propuesta o consulta. Si vas a aportar materiales históricos, describe qué son, su procedencia aproximada y cualquier dato relevante."></textarea>
+          <textarea name="mensaje" required placeholder="Cuéntanos brevemente sobre tu propuesta o consulta. Si vas a aportar materiales históricos, describe qué son, su procedencia aproximada y cualquier dato relevante."></textarea>
         </label>
         <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:8px">
           <button type="submit" class="btn btn-primary">Enviar mensaje <span class="arrow">→</span></button>
           <span style="font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gris)">Respuesta en 5—7 días hábiles</span>
         </div>
-        <p data-status style="display:none;margin-top:14px;padding:14px 16px;background:var(--paper);border:1px solid var(--brass);border-radius:4px;color:var(--ink);font-size:14px">
-          <strong style="color:var(--caoba)">Gracias por escribir.</strong> Este es un formulario de demostración — para enviar tu mensaje, usa una de las direcciones de correo del directorio o escríbenos a <a href="mailto:contacto@bonnelly.org" style="color:var(--caoba);text-decoration:underline">contacto@bonnelly.org</a>.
-        </p>
+        <p data-status role="status" aria-live="polite" style="display:none;margin-top:14px;padding:14px 16px;background:var(--paper);border:1px solid var(--brass);border-radius:4px;color:var(--ink);font-size:14px"></p>
       </form>
     </div>
   </div>
@@ -291,5 +289,40 @@
   </div>
 </footer>
 
+
+<script>
+/* Contact form: opens the visitor's email program with the message ready,
+   addressed to the right team according to the type of enquiry. */
+(function () {
+  var f = document.getElementById('contact-form');
+  if (!f) return;
+  var status = f.querySelector('[data-status]');
+  function say(html, ok) {
+    status.innerHTML = html;
+    status.style.borderColor = ok ? 'var(--brass)' : 'var(--caoba)';
+    status.style.display = 'block';
+  }
+  f.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!f.checkValidity()) {
+      var bad = f.querySelector(':invalid');
+      say('<strong style="color:var(--caoba)">Falta un dato.</strong> Revisa el campo marcado: tipo de consulta, nombre, un correo válido y el mensaje son obligatorios.', false);
+      if (bad) bad.focus();
+      return;
+    }
+    var d = new FormData(f);
+    var opt = f.tipo.options[f.tipo.selectedIndex];
+    var to = opt.getAttribute('data-to') || 'contacto@bonnelly.org';
+    var subject = d.get('tipo') + ' — ' + d.get('nombre');
+    var body = 'Tipo de consulta: ' + d.get('tipo') +
+      '\nNombre: ' + d.get('nombre') +
+      '\nCorreo: ' + d.get('correo') +
+      (d.get('institucion') ? '\nInstitución: ' + d.get('institucion') : '') +
+      '\n\n' + d.get('mensaje');
+    window.location.href = 'mailto:' + to + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    say('<strong style="color:var(--caoba)">Casi listo.</strong> Se ha abierto tu programa de correo con el mensaje preparado para <a href="mailto:' + to + '" style="color:var(--caoba);text-decoration:underline">' + to + '</a>. Solo tienes que pulsar <em>Enviar</em> allí. Si no se abrió, escríbenos directamente a esa dirección.', true);
+  });
+})();
+</script>
 </body>
 </html>

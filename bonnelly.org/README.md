@@ -13,5 +13,6 @@ Copia de la web publicada en https://bonnelly.org (Vercel), con los arreglos de 
 6. **Sección activa del menú**: se marca bien con las direcciones sin ".html".
 7. **Móvil**: la página ya no se desplaza hacia los lados y el formulario de contacto cabe en pantalla.
 
-## Pendiente (no tocado)
-- El formulario de contacto no envía nada: solo muestra el mensaje de "enviado".
+8. **Formulario de contacto**: antes no enviaba nada. Ahora comprueba los datos y abre el programa de
+   correo del visitante con el mensaje ya escrito, dirigido según el tipo de consulta
+   (archivo@, alianzas@, programas@, prensa@ o contacto@bonnelly.org).
